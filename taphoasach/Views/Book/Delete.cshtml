@@ -1,0 +1,17 @@
+﻿@model taphoasach.Models.book
+
+<h2>Xác nhận xóa</h2>
+
+<p>Bạn có chắc muốn xóa sách này không?</p>
+
+<ul>
+    <li><b>Tên:</b> @Model.Title</li>
+    <li><b>Tác giả:</b> @Model.Author</li>
+    <li><b>Giá:</b> @Model.Price</li>
+</ul>
+
+@using (Html.BeginForm("DeleteConfirmed", "Book", new { id = Model.Id }, FormMethod.Post))
+{
+    <button type="submit">Xóa</button>
+    <a href="/Book/Index">Hủy</a>
+}

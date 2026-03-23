@@ -1,0 +1,14 @@
+﻿@model taphoasach.Models.book
+
+<h2>Thêm sách</h2>
+
+@using (Html.BeginForm("Create", "Book", FormMethod.Post, new { enctype = "multipart/form-data" }))
+{
+    <p>Tên: @Html.TextBoxFor(m => m.Title)</p>
+    <p>Tác giả: @Html.TextBoxFor(m => m.Author)</p>
+    <p>Giá: @Html.TextBoxFor(m => m.Price)</p>
+    <p>Số lượng: @Html.TextBoxFor(m => m.Quantity)</p>
+    <input type="file" name="ImageFile" />
+
+    <button type="submit">Thêm</button>
+}

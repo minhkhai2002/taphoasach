@@ -1,0 +1,15 @@
+﻿@model taphoasach.Models.book
+
+<h2>Sửa sách</h2>
+
+@using (Html.BeginForm())
+{
+    @Html.HiddenFor(m => m.Id)
+
+    <p>Tên: @Html.TextBoxFor(m => m.Title)</p>
+    <p>Tác giả: @Html.TextBoxFor(m => m.Author)</p>
+    <p>Giá: @Html.TextBoxFor(m => m.Price)</p>
+    <p>Số lượng: @Html.TextBoxFor(m => m.Quantity)</p>
+
+    <button type="submit">Lưu</button>
+}
